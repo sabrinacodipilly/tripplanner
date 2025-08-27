@@ -39,7 +39,7 @@ def init_db(db_name="trip_planner_v2.db"):
         )
     ''')
 
-    # Create a table for exchange rates (hardcoded for simplicity)
+    # Create a table for exchange rates
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS ExchangeRates (
             currency_code TEXT PRIMARY KEY,
